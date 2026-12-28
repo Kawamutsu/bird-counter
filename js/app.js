@@ -4,24 +4,8 @@
  */
 
 'use strict';
-const DEFAULT_SPECIES = [
-  'ドバト',
-  'ハシボソガラス',
-  'ハシブトガラス',
-  'ハシブトガラ',
-  'ヤマガラ',
-  'ヒガラ',
-  'シジュウカラ',
-  'ヒヨドリ',
-  'ムクドリ',
-  'スズメ'];
-const DEFAULT_CHOICES = {
-  sex: ['U', 'M', 'F'],
-  age: ['U', 'A', 'J'],
-  method: ['V', 'S', 'SV', 'C', 'NFC', '死体'],
-  behavior: ['採餌', '飛翔', '休息', '渡り・移動', '抱卵', '羽繕い', '水浴び'],
-  posture: ['U', 'Tucked', 'Untucked', 'Standing on one leg', 'Sitting']
-};
+const DEFAULT_SPECIES = ['任意の種名に変更可能'];
+const DEFAULT_CHOICES = {項目も自由に: ['U', 'M', 'F'],};
 const KEY = 'bird-counter-records-v1';
 const SETTINGS_KEY = 'bird-counter-settings-v1';
 const NEXT_ID_KEY = 'bird-counter-next-id-v1';

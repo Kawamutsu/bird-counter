@@ -328,11 +328,13 @@ label {
 }
 
 .table-scroll {
-   overflow-x: auto;
-   max-width: 100%;
-   overscroll-behavior-x: contain;
-   border: 1px solid #e1e9e2;
-   border-radius: 10px
+    overflow-x: auto;
+    overflow-y: auto;
+    max-width: 100%;
+    max-height: 60vh;
+    overscroll-behavior-x: contain;
+    border: 1px solid #e1e9e2;
+    border-radius: 10px
 }
 
 .data-table {
